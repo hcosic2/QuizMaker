@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "vHDDy8kZfXQ=",
+  "success": true,
+  "projectFilePath": "D:\\HC\\Job\\QuizMaker\\QuizMaker\\QuizMaker.Infrastructure.Exporters\\QuizMaker.Infrastructure.Exporters.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\H\\.nuget\\packages\\system.componentmodel.composition\\10.0.2\\system.componentmodel.composition.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

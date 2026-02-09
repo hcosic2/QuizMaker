@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\QuizMaker.Presentation.Api.props" />
+</Project>

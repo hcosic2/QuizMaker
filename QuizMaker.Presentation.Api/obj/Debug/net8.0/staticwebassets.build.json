@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "4MYHGaYVNkXFDnpQ8VZdA0UNnQ06XwlOp7GK5NwbXBQ=",
+  "Source": "QuizMaker.Presentation.Api",
+  "BasePath": "_content/QuizMaker.Presentation.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.1.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\QuizMaker.Application\QuizMaker.Application.csproj" />
+    <ProjectReference Include="..\QuizMaker.Application.Contracts\QuizMaker.Application.Contracts.csproj" />
+    <ProjectReference Include="..\QuizMaker.Infrastructure.Db\QuizMaker.Infrastructure.Db.csproj" />
+    <ProjectReference Include="..\QuizMaker.Infrastructure.Exporters\QuizMaker.Infrastructure.Exporters.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Exporters\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Exporters\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Exporters\QuizMaker.Infrastructure.Exporters.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

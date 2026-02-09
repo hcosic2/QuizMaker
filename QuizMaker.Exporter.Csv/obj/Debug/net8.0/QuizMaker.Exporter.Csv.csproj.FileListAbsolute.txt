@@ -1,0 +1,17 @@
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Exporter.Csv\bin\Debug\net8.0\QuizMaker.Exporter.Csv.deps.json
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Exporter.Csv\bin\Debug\net8.0\QuizMaker.Exporter.Csv.dll
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Exporter.Csv\bin\Debug\net8.0\QuizMaker.Exporter.Csv.pdb
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Exporter.Csv\bin\Debug\net8.0\QuizMaker.Application.Contracts.dll
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Exporter.Csv\bin\Debug\net8.0\QuizMaker.Domain.dll
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Exporter.Csv\bin\Debug\net8.0\QuizMaker.Application.Contracts.pdb
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Exporter.Csv\bin\Debug\net8.0\QuizMaker.Domain.pdb
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Exporter.Csv\obj\Debug\net8.0\QuizMaker.Exporter.Csv.csproj.AssemblyReference.cache
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Exporter.Csv\obj\Debug\net8.0\QuizMaker.Exporter.Csv.GeneratedMSBuildEditorConfig.editorconfig
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Exporter.Csv\obj\Debug\net8.0\QuizMaker.Exporter.Csv.AssemblyInfoInputs.cache
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Exporter.Csv\obj\Debug\net8.0\QuizMaker.Exporter.Csv.AssemblyInfo.cs
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Exporter.Csv\obj\Debug\net8.0\QuizMaker.Exporter.Csv.csproj.CoreCompileInputs.cache
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Exporter.Csv\obj\Debug\net8.0\QuizMake.1DA7D3ED.Up2Date
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Exporter.Csv\obj\Debug\net8.0\QuizMaker.Exporter.Csv.dll
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Exporter.Csv\obj\Debug\net8.0\refint\QuizMaker.Exporter.Csv.dll
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Exporter.Csv\obj\Debug\net8.0\QuizMaker.Exporter.Csv.pdb
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Exporter.Csv\obj\Debug\net8.0\ref\QuizMaker.Exporter.Csv.dll

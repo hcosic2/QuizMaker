@@ -1,0 +1,15 @@
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Application.Contracts\bin\Debug\net8.0\QuizMaker.Application.Contracts.deps.json
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Application.Contracts\bin\Debug\net8.0\QuizMaker.Application.Contracts.dll
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Application.Contracts\bin\Debug\net8.0\QuizMaker.Application.Contracts.pdb
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Application.Contracts\bin\Debug\net8.0\QuizMaker.Domain.dll
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Application.Contracts\bin\Debug\net8.0\QuizMaker.Domain.pdb
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Application.Contracts\obj\Debug\net8.0\QuizMaker.Application.Contracts.csproj.AssemblyReference.cache
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Application.Contracts\obj\Debug\net8.0\QuizMaker.Application.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Application.Contracts\obj\Debug\net8.0\QuizMaker.Application.Contracts.AssemblyInfoInputs.cache
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Application.Contracts\obj\Debug\net8.0\QuizMaker.Application.Contracts.AssemblyInfo.cs
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Application.Contracts\obj\Debug\net8.0\QuizMaker.Application.Contracts.csproj.CoreCompileInputs.cache
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Application.Contracts\obj\Debug\net8.0\QuizMake.A333596C.Up2Date
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Application.Contracts\obj\Debug\net8.0\QuizMaker.Application.Contracts.dll
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Application.Contracts\obj\Debug\net8.0\refint\QuizMaker.Application.Contracts.dll
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Application.Contracts\obj\Debug\net8.0\QuizMaker.Application.Contracts.pdb
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Application.Contracts\obj\Debug\net8.0\ref\QuizMaker.Application.Contracts.dll

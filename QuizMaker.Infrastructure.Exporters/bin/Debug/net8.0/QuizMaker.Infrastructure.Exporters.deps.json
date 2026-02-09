@@ -1,0 +1,71 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "QuizMaker.Infrastructure.Exporters/1.0.0": {
+        "dependencies": {
+          "QuizMaker.Application.Contracts": "1.0.0",
+          "System.ComponentModel.Composition": "10.0.2"
+        },
+        "runtime": {
+          "QuizMaker.Infrastructure.Exporters.dll": {}
+        }
+      },
+      "System.ComponentModel.Composition/10.0.2": {
+        "runtime": {
+          "lib/net8.0/System.ComponentModel.Composition.dll": {
+            "assemblyVersion": "10.0.0.2",
+            "fileVersion": "10.0.225.61305"
+          }
+        }
+      },
+      "QuizMaker.Application.Contracts/1.0.0": {
+        "dependencies": {
+          "QuizMaker.Domain": "1.0.0"
+        },
+        "runtime": {
+          "QuizMaker.Application.Contracts.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "QuizMaker.Domain/1.0.0": {
+        "runtime": {
+          "QuizMaker.Domain.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "QuizMaker.Infrastructure.Exporters/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "System.ComponentModel.Composition/10.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-z2jrrqavHteGsK2/8nQstxSEQb/WQNOmLxWpTFf5HMDcdzZKd/Ohn+ZEXUMyJ7RdtkIw/ZXLU+/8oRdw1QBYCA==",
+      "path": "system.componentmodel.composition/10.0.2",
+      "hashPath": "system.componentmodel.composition.10.0.2.nupkg.sha512"
+    },
+    "QuizMaker.Application.Contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "QuizMaker.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

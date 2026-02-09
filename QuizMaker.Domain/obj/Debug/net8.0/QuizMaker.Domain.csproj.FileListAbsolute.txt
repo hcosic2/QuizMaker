@@ -1,0 +1,11 @@
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Domain\bin\Debug\net8.0\QuizMaker.Domain.deps.json
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Domain\bin\Debug\net8.0\QuizMaker.Domain.dll
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Domain\bin\Debug\net8.0\QuizMaker.Domain.pdb
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Domain\obj\Debug\net8.0\QuizMaker.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Domain\obj\Debug\net8.0\QuizMaker.Domain.AssemblyInfoInputs.cache
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Domain\obj\Debug\net8.0\QuizMaker.Domain.AssemblyInfo.cs
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Domain\obj\Debug\net8.0\QuizMaker.Domain.csproj.CoreCompileInputs.cache
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Domain\obj\Debug\net8.0\QuizMaker.Domain.dll
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Domain\obj\Debug\net8.0\refint\QuizMaker.Domain.dll
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Domain\obj\Debug\net8.0\QuizMaker.Domain.pdb
+D:\HC\Job\QuizMaker\QuizMaker\QuizMaker.Domain\obj\Debug\net8.0\ref\QuizMaker.Domain.dll
